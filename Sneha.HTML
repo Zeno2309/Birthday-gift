@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        /* --- General Styles --- */
+        :root {
+            --primary-color: #ff9a9e;
+            --secondary-color: #fad0c4;
+            --text-color: #4a4a4a;
+            --bg-color: #fff9f9;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* --- Header / Hero Section --- */
+        header {
+            height: 100vh;
+            background: linear-gradient(120deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+            animation: fadeIn 2s ease-out;
+        }
+
+        .scroll-down {
+            margin-top: 50px;
+            font-size: 2rem;
+            animation: float 2s infinite ease-in-out;
+            cursor: pointer;
+        }
+
+        /* --- Content Sections --- */
+        section {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+        }
+
+        /* --- Photo Gallery Grid --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            background-color: #eee; /* Placeholder color */
+        }
+
+        /* --- Letter Section --- */
+        .letter {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: left;
+            position: relative;
+        }
+
+        .letter::before {
+            content: "❝";
+            font-size: 5rem;
+            color: var(--secondary-color);
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            opacity: 0.5;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--text-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Happy Birthday, [SNEHA]!</h1>
+        <p>To the world’s greatest best friend.</p>
+        <div class="scroll-down">⬇</div>
+    </header>
+
+    
+    <section id="letter">
+        <h2>A Note for You</h2>
+        <div class="letter">
+            <p><strong>Dear [Sneha],</strong></p>
+            <p>
+                I wanted to create something special for you. 
+                Thank you for being the person who always listens, laughs at my bad jokes, 
+                and supports me no matter what. ALso thanks for Tolrating me even if i'm boaring. 
+            </p>
+            <p>
+                I hope this year brings you as much joy as you bring into my life. 
+                Let's make even more memories this year!
+            </p>
+            <p>Love,<br><strong>[Utkarsh]</strong></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ just for you.</p>
+    </footer>
+
+</body>
+</html>
